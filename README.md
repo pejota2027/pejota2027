@@ -14,9 +14,7 @@
 
 ---
 
-### 🎓 Jornada Acadêmica & Foco em BI
-
-- 📊 Aprendendo a transformar dados brutos em **dashboards claros**, KPIs e respostas para o negócio
+- 📊 Transformando dados brutos em **dashboards claros**, KPIs e respostas para o negócio
 - 🗄️ Praticando **SQL**, **modelagem de dados** e organização de bases para análise
 - 🧪 Documentando projetos e desafios práticos e estudos de caso por aqui.
 
