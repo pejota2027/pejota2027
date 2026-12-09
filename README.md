@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Olá, eu sou Patrick 👋</h1>
-  <p><b>Estudante de Tecnologia</b> | Explorando <b>Business Intelligence (BI)</b>, análise de dados e resolução de problemas com código.</p>
+  <p> | Explorando <b>Business Intelligence (BI)</b>, análise de dados e resolução de problemas com código.</p>
   
   <p>
     <a href="https://linkedin.com/in/SEU-USUARIO" target="_blank">
