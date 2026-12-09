@@ -36,6 +36,6 @@
 
 | Repositório | Foco do Estudo / Entrega | Ferramentas |
 | :--- | :--- | :--- |
-| **[Treinando uma IA de aprendizagem](https://github.com/pejota2027/DIO-treinando-uma-IA-de-aprendizagem)** | Programação, dados e inteligência artificial de forma aplicada. | `ERP`, `TMS`, `EMS` |
+| **[Treinando uma IA de aprendizagem](https://github.com/pejota2027/DIO-treinando-uma-IA-de-aprendizagem)** | Programação, dados e inteligência artificial de forma aplicada. | `NotebookLLM`, `Github`, `Prompt Engineer` |
 
 ---
