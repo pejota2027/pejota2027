@@ -36,6 +36,6 @@
 
 | Repositório | Foco do Estudo / Entrega | Ferramentas |
 | :--- | :--- | :--- |
-| **[Accenture - Python para Análise e Automação de Dados](https://github.com/SEU-USUARIO/projeto-bi-vendas)** | Programação, dados e inteligência artificial de forma aplicada. | `Python`, `SQL`, `Machine Learning` |
+| **[Treinando uma IA de aprendizagem](https://github.com/pejota2027/DIO-treinando-uma-IA-de-aprendizagem)** | Programação, dados e inteligência artificial de forma aplicada. | `ERP`, `TMS`, `EMS` |
 
 ---
